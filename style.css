@@ -1,0 +1,269 @@
+/* ==========================================================================
+   1. REGRAS GERAIS E LAYOUT BASE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.conteiner {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("imagemEspaço1.avif"); /* Nota: O arquivo 6 usava "backkgranound.avif" */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.filho {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.filho img {
+    max-height: 60px;
+    width: auto;
+}
+
+.filho1 {
+    width: 100%;
+    height: 60px;
+    margin-top: 65px;
+}
+
+/* ==========================================================================
+   2. MENU DE NAVEGAÇÃO
+   ========================================================================== */
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+/* ==========================================================================
+   3. TÍTULOS E TEXTOS GENERICA
+   ========================================================================== */
+.titulo {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+.subtitulo {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.texto {
+    text-align: center;
+    font-size: 20px;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.texto p {
+    font-size: 20px;
+    text-align: left;
+}
+
+.texto_img1,
+.texto_img2,
+.texto_img3 {
+    color: black;
+    margin-top: 10px;
+}
+
+/* ==========================================================================
+   4. NOTÍCIAS E CARDS (QUADRADOS)
+   ========================================================================== */
+#noticia {
+    width: 100%;
+    height: 70vh;
+}
+
+#noticia1 {
+    width: 100%;
+    height: 100vh;
+}
+
+.noticia {
+    height: 85vh;
+    width: 99vw;
+}
+
+.noticias {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.quadrado {
+    width: 600px;
+    height: 680px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    border-style: hidden;
+}
+
+.quadrado img {
+    width: 100%;
+    height: 75%;
+    display: block;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.noticiaNasa1 {
+    width: 100%;
+    height: 100%;
+    display: block;
+    padding: 0.1px;
+}
+
+.noticiaNasa2 {
+    width: 38%;
+    height: 35%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-left: 160px;
+}
+
+/* ==========================================================================
+   5. SEÇÃO DE CONTATO E FORMULÁRIOS
+   ========================================================================== */
+.contato_box {
+    width: 1000px;
+    height: 700px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 120px auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.cabecalho {
+    height: 60px;
+    border-bottom: 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cabecalho h2 {
+    font-family: sans-serif;
+    color: black;
+}
+
+.conteudo {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color: black;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.conteudo p {
+    margin: 8px 0;
+    font-size: 24px;
+}
+
+fieldset {
+    text-align: center;
+}
+
+legend {
+    margin: 0 auto;
+    padding: 0 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    margin-right: 40px;
+    gap: 10px;
+}
+
+/* ==========================================================================
+   6. NOVIDADES E ELEMENTOS ADICIONAIS
+   ========================================================================== */
+.titulo_novidades {
+    font-size: 30px;
+    text-align: left;
+    color: white;
+    margin-left: 50px;
+}
+
+.subtitulo_cronograma_lancamento {
+    font-size: 30px;
+    text-align: center;
+    color: white;
+}
+
+.conteiner_novidades {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 200px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.items {
+    margin: 20px;
+}
+
+.item .subtitulo {
+    align-items: flex-start;
+}
+
+.item img {
+    height: 170px;
+    width: 300px;
+}
+
+.campo_explorar {
+    height: 30px;
+    width: 150px;
+    background-color: black;
+    border: 1px solid gray;
+}
+
+.image {
+    width: 7%;
+}
